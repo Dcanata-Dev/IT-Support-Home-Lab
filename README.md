@@ -27,12 +27,12 @@ The goal is to develop practical technical skills through a virtual home lab, do
 
 | Project | Description | Status |
 |---|---|---|
-| 01 | Virtual Lab Setup | In Progress |
-| 02 | Network Connectivity & Troubleshooting | In Progress |
-| 03 | Active Directory & User Management | Planned |
-| 04 | Helpdesk Troubleshooting Scenarios | Planned |
+| 01 | Virtual Lab Setup | Completed |
+| 02 | Network Connectivity & Troubleshooting | Completed |
+| 03 | Active Directory & User Management |Completed |
+| 04 | Additional Helpdesk Troubleshooting Scenarios | Planned |
 
-## Learning Goals
+## Skills Practiced
 
 - Windows operating system support
 - Windows Server administration
@@ -44,6 +44,6 @@ The goal is to develop practical technical skills through a virtual home lab, do
 
 ## Documentation
 
-Each project will include its objectives, configuration steps, troubleshooting process, results, and supporting screenshots.
+Each project includes its objectives, configuration steps, troubleshooting process, results, and supporting screenshots.
 
 This portfolio will grow as I complete additional hands-on exercises.
