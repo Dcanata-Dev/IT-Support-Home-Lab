@@ -1,1 +1,79 @@
+# HD-003 – Finance Shared-Folder Permissions
 
+**Ticket ID:** HD-003  
+**Status:** Resolved  
+**Category:** File Sharing / Access Permissions  
+**Priority:** Normal  
+**Environment:** Windows Server 2025 / Windows 11 / Active Directory  
+**Domain:** adlab.test  
+**Type:** Simulated Help Desk Ticket
+
+## Issue Reported
+
+A user requires read-only access to a shared Finance folder. The user should be able to open and read documents but should not be able to create, modify, or delete files.
+
+## Environment
+
+- Server: HELPDESK-SRV01
+- Client: Windows 11 Help Desk Lab
+- Domain user: ADLAB\amorgan
+- Active Directory security group: Finance_ReadOnly
+- Shared folder: C:\Shares\Finance
+- Network share: \\10.0.2.10\Finance
+
+## Troubleshooting and Configuration
+
+1. Opened Active Directory Users and Computers on the Windows Server.
+2. Created a Global Security group named Finance_ReadOnly.
+3. Added the test account amorgan to the group.
+4. Created the Finance folder under C:\Shares.
+5. Shared the folder using the share name Finance.
+6. Configured share permissions to allow Finance_ReadOnly read access only.
+7. Configured NTFS permissions to allow Read & Execute, List Folder Contents, and Read.
+8. Preserved the existing SYSTEM and Administrators permissions.
+
+## Verification
+
+Signed into the Windows 11 client using ADLAB\amorgan.
+
+Accessed the shared folder using:
+
+`\\10.0.2.10\Finance`
+
+**Read-access test:** Successfully opened Finance_Test.txt and viewed its contents.
+
+**Write-access test:** Attempted to create a new text file. Windows denied the action due to insufficient permissions.
+
+## Resolution
+
+The Finance_ReadOnly group was successfully configured with read-only access to the Finance network share.
+
+The user could open and read the test document but could not create new files.
+
+The results confirmed that the configured share and NTFS permissions enforced the intended access restrictions.
+
+## Skills Practiced
+
+- Active Directory security group creation
+- Adding users to security groups
+- Windows file-sharing configuration
+- Share permissions
+- NTFS permissions
+- Read-only access configuration
+- UNC network paths
+- Permission troubleshooting
+- Access verification and documentation
+
+## Evidence
+
+Supporting screenshots are stored in the `screenshots` folder:
+
+- Finance_ReadOnly group properties
+- Finance_ReadOnly group membership
+- Finance folder NTFS permissions
+- Successful read-access test
+- Denied write-access test
+
+## Outcome
+
+**Resolved – Read access verified; write access successfully restricted.**
